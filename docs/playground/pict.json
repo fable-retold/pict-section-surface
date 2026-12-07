@@ -1,0 +1,8 @@
+{
+	"Product": "SurfacePlayground",
+	"SurfaceViewConfig":
+	{
+		"Prefixes": [ "/surface" ],
+		"StateAddress": "PlaygroundSurface"
+	}
+}

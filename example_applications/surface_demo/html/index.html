@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Surface demo</title>
+	<style>
+		html, body { margin: 0; min-height: 100%; background: #f4f6f8; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+		.demo-links { display: flex; flex-wrap: wrap; gap: 12px; max-width: 860px; margin: 0 auto; padding: 16px 24px 0; box-sizing: border-box; font-size: 14px; }
+		.demo-links a { color: #2470a0; }
+	</style>
+	<style id="PICT-CSS"></style>
+</head>
+<body>
+	<nav class="demo-links">
+		<a href="#/surface/welcome">Getting started</a>
+		<a href="#/surface/notes">Two notes</a>
+		<a href="#/surface/nothing-here">A key with no page</a>
+		<a href="#/surface/Not_A_Key">Not a link</a>
+	</nav>
+	<div id="Surface-Demo"></div>
+	<script src="./surface_demo.min.js"></script>
+	<script>
+		Pict.safeOnDocumentReady(function ()
+		{
+			Pict.safeLoadPictApplication(window.SurfaceDemo, 1);
+		});
+	</script>
+</body>
+</html>

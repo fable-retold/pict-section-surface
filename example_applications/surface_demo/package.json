@@ -1,0 +1,25 @@
+{
+	"name": "surface_demo",
+	"version": "1.0.0",
+	"description": "pict-section-surface over the in-memory provider: a Steps panel type, a status line, the sticky bar and step routes, with no server.",
+	"main": "source/Surface-Demo-Application.js",
+	"scripts": {
+		"build": "npx quack build && npx quack copy"
+	},
+	"author": "steven velozo <steven@velozo.com>",
+	"license": "MIT",
+	"copyFilesSettings": {
+		"whenFileExists": "overwrite"
+	},
+	"copyFiles": [
+		{ "from": "./html/*", "to": "./dist/" }
+	],
+	"retold": {
+		"ExampleApplication": {
+			"Stage": true,
+			"Title": "Surface Demo",
+			"Summary": "Two pages from the in-memory provider: a Steps panel type with step routes, the status line and the sticky bar, and the Missing and NotALink states.",
+			"Complexity": "Basic"
+		}
+	}
+}

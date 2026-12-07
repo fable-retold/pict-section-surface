@@ -1,0 +1,35 @@
+{
+	"name": "pict-section-surface",
+	"version": "1.0.0",
+	"description": "A manifest drawn as a phone-ready page of typed panels at a deep-linkable route: a header, a status line, panels in manifest order and a sticky bar, with a poll only while something is in flight. The host brings its panel types and a data provider; the module makes no request of its own.",
+	"main": "source/Pict-Section-Surface.js",
+	"files": [
+		"source"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/fable-retold/pict-section-surface.git"
+	},
+	"scripts": {
+		"test": "npx mocha -u tdd -R spec --exit test/*_tests.js",
+		"build": "npx quack build && (cd example_applications/surface_demo && npx quack build && npx quack copy)",
+		"docs": "npx quack prepare-docs ./docs",
+		"docs-serve": "npx quack docs-serve ./docs"
+	},
+	"author": "steven velozo <steven@velozo.com>",
+	"license": "MIT",
+	"dependencies": {
+		"pict-provider": "^1.0.13",
+		"pict-view": "^1.0.68"
+	},
+	"devDependencies": {
+		"chai": "^4.5.0",
+		"jsdom": "^25.0.1",
+		"mocha": "^11.0.1",
+		"pict": "^1.0.392",
+		"pict-application": "^1.0.33",
+		"pict-docuserve": "^1.4.4",
+		"pict-router": "^1.0.13",
+		"quackage": "^1.3.0"
+	}
+}

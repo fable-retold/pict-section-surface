@@ -1,0 +1,108 @@
+{
+	"Generated": "2026-12-07T00:14:57.021Z",
+	"Mode": "module",
+	"GitHubOrg": "fable-retold",
+	"DefaultBranch": "master",
+	"Module": {
+		"Name": "pict-section-surface",
+		"Repo": "pict-section-surface",
+		"Group": "",
+		"Branch": "master",
+		"HasDocs": true,
+		"HasCover": true,
+		"Sidebar": [
+			{
+				"Title": "Getting Started",
+				"Children": [
+					{
+						"Title": "Overview",
+						"Path": "README.md"
+					},
+					{
+						"Title": "Code Playground",
+						"Path": "playground.md"
+					}
+				]
+			},
+			{
+				"Title": "Reference",
+				"Children": [
+					{
+						"Title": "Panel types and panel sets",
+						"Path": "panel-types.md"
+					},
+					{
+						"Title": "Data and host callbacks",
+						"Path": "host.md"
+					},
+					{
+						"Title": "The contracts",
+						"Path": "contracts.md"
+					}
+				]
+			},
+			{
+				"Title": "Examples",
+				"Children": [
+					{
+						"Title": "Example applications",
+						"Path": "examples/README.md"
+					}
+				]
+			},
+			{
+				"Title": "Retold Ecosystem",
+				"Children": [
+					{
+						"Title": "Pict",
+						"Path": "https://fable-retold.github.io/pict/README.md"
+					},
+					{
+						"Title": "Pict View",
+						"Path": "https://fable-retold.github.io/pict-view/README.md"
+					},
+					{
+						"Title": "Pict Provider",
+						"Path": "https://fable-retold.github.io/pict-provider/README.md"
+					},
+					{
+						"Title": "Pict Router",
+						"Path": "https://fable-retold.github.io/pict-router/README.md"
+					},
+					{
+						"Title": "Pict Section Theme",
+						"Path": "https://fable-retold.github.io/pict-section-theme/README.md"
+					}
+				]
+			}
+		],
+		"DocFiles": [
+			".nojekyll",
+			"README.md",
+			"_cover.md",
+			"_playground.json",
+			"_sidebar.md",
+			"_topbar.md",
+			"_version.json",
+			"contracts.md",
+			"examples/README.md",
+			"examples/surface_demo/README.md",
+			"examples/surface_demo/index.html",
+			"examples/surface_demo/surface_demo.min.js",
+			"host.md",
+			"index.html",
+			"panel-types.md",
+			"playground/app.json",
+			"playground/appdata.json",
+			"playground/application.js",
+			"playground/pict.json",
+			"playground/runtime/pict-application.min.js",
+			"playground/runtime/pict-section-surface.min.js",
+			"playground/runtime/pict.min.js",
+			"playground.md",
+			"retold-catalog.json",
+			"retold-keyword-index.json"
+		]
+	},
+	"Groups": []
+}

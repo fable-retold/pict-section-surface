@@ -1,0 +1,6 @@
+{
+	"Name": "pict-section-surface",
+	"Version": "1.0.0",
+	"Description": "A manifest drawn as a phone-ready page of typed panels at a deep-linkable route: a header, a status line, panels in manifest order and a sticky bar, with a poll only while something is in flight. The host brings its panel types and a data provider; the module makes no request of its own.",
+	"GeneratedAt": "2026-12-07T00:14:57.185Z"
+}

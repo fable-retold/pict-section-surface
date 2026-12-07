@@ -1,0 +1,21 @@
+{
+	"PlaygroundRoute": { "Prefix": "/surface", "Params": { "key": "welcome" } },
+	"SurfaceStores":
+	{
+		"Surface":
+		{
+			"Surfaces":
+			{
+				"welcome":
+				{
+					"Name": "Playground",
+					"Panels":
+					[
+						{ "Type": "Note", "Title": "A note", "Markdown": "This page is the manifest under SurfaceStores.Surface.Surfaces.welcome in Initial AppData. With no RenderMarkdown callback a Note is drawn as escaped text, so <b>this</b> is not bold." },
+						{ "Type": "Counter", "Title": "A panel type of your own", "Start": 3 }
+					]
+				}
+			}
+		}
+	}
+}
